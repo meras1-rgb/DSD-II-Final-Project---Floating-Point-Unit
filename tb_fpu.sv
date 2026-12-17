@@ -1,6 +1,6 @@
 // tb_fpu.sv -- testbench for single_precision_FPU
 // Runs hardcoded edge cases and then 10,000 random cases
-// compares answers against a refrence model
+// compares answers against a reference model
 `timescale 1ns/1ps
 module tb_fpu;
     logic        clk = 0;
